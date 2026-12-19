@@ -1,6 +1,8 @@
 
 # Locadora de Dvds
 
+[![CI](https://github.com/Kirmct/movies-rental/actions/workflows/ci.yml/badge.svg)](https://github.com/Kirmct/movies-rental/actions/workflows/ci.yml)
+
 Projeto consiste na implementação do backend de uma locadora de Dvds. Foi utilizado mensageria com RabbitMQ para comunicação entre Apis, C# e .NET, bancos de dados relacionais e não relacionais, além de cacheamento e padrões e projeto para melhor arquitetura da solução.
 
 
