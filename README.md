@@ -23,3 +23,11 @@ Projeto consiste na implementação do backend de uma locadora de Dvds. Foi util
 
 Com este projeto pude me aprofundar e conhecer mais sobre mensagerias, como trabalhar com filas e usar múltiplos bancos de dados em uma aplicação. Além de estruturar de maneira eficiente e organizada a arquitetura do projeto.
 
+## Configuração
+
+A senha do SQL Server não fica no repositório: o `appsettings.json` usa o marcador `YOUR_PASSWORD`. Defina a connection string real com uma variável de ambiente antes de rodar a API:
+
+```bash
+export ConnectionStrings__SqlConnection="Server=localhost,1433;Database=MoviesRentalDb;User Id=sa;Password=<sua senha>;TrustServerCertificate=true"
+```
+
